@@ -1,0 +1,5 @@
+outs:
+- md5: 8928509d69710b059c7b4bd6efeda496
+  size: 711
+  hash: md5
+  path: preprocessing.pkl
